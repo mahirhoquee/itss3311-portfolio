@@ -49,3 +49,9 @@ Skills: Exceptions, assertions, functions, file I/O.
 
 Python, data structures, functions, GUI development,
 input validation, debugging, software testing, and GitHub.
+
+## Career Map Reflection
+
+The business process design card surprised me the most
+because I did not realize how closely programming logic
+relates to clinical decision-making in healthcare.
